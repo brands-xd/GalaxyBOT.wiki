@@ -1,4 +1,4 @@
-> Galaxy dosent reply went I use a command
+> Galaxy dosent reply when I use a command
 _Ans: Please report Mariott Marquis Bots or DM HasanBrandsXD probably Galaxy was disconnected from your/order shard._
 
 
