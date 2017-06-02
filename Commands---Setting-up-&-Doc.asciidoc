@@ -1,0 +1,109 @@
+All though, Galaxy needs to be setted up for her best performance upon your guild.
+**First off first - Checking the ping**
+__We need to see that Galaxy's ping is below 1,000 ms for your Shard.__
+You can check it by the ++&ping++ command. If its more than 1,000 ms that means Galaxy is disconnected from the shard and has a late response. If the ping is more than 1,000 ms please ping the Mariott Execs. (https://discord.gg/7bDRSbY)
+
+
+**The Help Command**
+Just a normal asciidoc format text which shows the help commands upon your permission level.
+
+
+**8ball**
+It's an interactive 8ball which tells your future if you ask it a question. Well, it wont really tell your future, but eh. It's just for entertainment purposes.
+
+
+**about**
+Shows additional information for Galaxy (guilds, shards & more)
+
+
+**announcement**
+Shows the latest announcements & changelogs for Galaxy.
+
+
+**ban**
+(You need to have a 'Mods' role and the permissions with kick/ban)
+Bans the player from the guild (^) Usage: ++&ban (@mention) (reason)++
+- Mod logs are sent to Mariott Logs for security.
+
+
+**imdb**
+(API is currently down)
+Read FAQs for information.
+
+
+**invite**
+Shows the invite link for Galaxy - Updates if client id is changed.
+
+
+**kick**
+(You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
+Kicks the player from the guild (^) ++&kick (@mention) (reason)++
+
+
+**lockdown**
+(You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
+Locks the channel - should be in mili seconds!
+
+
+**mute**
+- Type mute again for unmute -
+(You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
+(Guild must require a 'muted' role)
+Mutes the mentioned player. ++&mute (@mention) (reason)
+
+
+**ping**
+Views the ping for your shard.
+
+
+**purge**
+Purges the number of messages you ask. ++&purge (number)++
+
+
+**revive**
+Our team is currently working on this (. . .)
+
+
+**roleinfo**
+Views the roleinfo needed for Galaxy.
+
+
+**russian**
+Our team is currently working on this (. . .)
+
+
+**say**
+Repeats what you say ++&say (message)++
+
+
+**sinfo**
+Views the guild info (owner, members, roles)
+
+
+**slot**
+Plays slot in Discord!
+
+
+**stats**
+Views the stats for you. Or the mentioned user ++&stats (@mention)++
+
+
+**status**
+Views the status for Galaxy ( powered by exana.io )
+
+
+**support-server**
+Views the link in your DMs for JW Mariott Marquis Bots.
+
+
+**unban**
+(You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
+Unbans the mentioned user.
+
+
+**urban**
+what does this do... /sarcasm
+
+
+**warn**
+Warns the mentioned user
