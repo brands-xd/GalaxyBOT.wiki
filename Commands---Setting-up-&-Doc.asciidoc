@@ -22,7 +22,7 @@ Shows the latest announcements & changelogs for Galaxy.
 
 **ban**
 (You need to have a 'Mods' role and the permissions with kick/ban)
-Bans the player from the guild (^) Usage: ++&ban (@mention) (reason)++
+Bans the user from the guild (^) Usage: ++&ban (@mention) (reason)++
 - Mod logs are sent to Mariott Logs for security.
 
 
@@ -37,7 +37,7 @@ Shows the invite link for Galaxy - Updates if client id is changed.
 
 **kick**
 (You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
-Kicks the player from the guild (^) ++&kick (@mention) (reason)++
+Kicks the user from the guild (^) ++&kick (@mention) (reason)++
 
 
 **lockdown**
@@ -49,7 +49,7 @@ Locks the channel - should be in mili seconds!
 - Type mute again for unmute -
 (You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
 (Guild must require a 'muted' role)
-Mutes the mentioned player. ++&mute (@mention) (reason)
+Mutes the mentioned user. ++&mute (@mention) (reason)
 
 
 **ping**
