@@ -36,18 +36,18 @@ Shows the invite link for Galaxy - Updates if client id is changed.
 
 
 **kick**
-(You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
+(You need to have a 'Mods' role and the permissions for mute/lockdown/kick/ban)
 Kicks the user from the guild (^) ++&kick (@mention) (reason)++
 
 
 **lockdown**
-(You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
+(You need to have a 'Mods' role and the permissions for mute/lockdown/kick/ban)
 Locks the channel - should be in mili seconds!
 
 
 **mute**
 - Type mute again for unmute -
-(You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
+(You need to have a 'Mods' role and the permissions for mute/lockdown/kick/ban)
 (Guild must require a 'muted' role)
 Mutes the mentioned user. ++&mute (@mention) (reason)
 
