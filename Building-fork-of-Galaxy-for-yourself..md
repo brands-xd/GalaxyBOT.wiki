@@ -1,0 +1,15 @@
+**Before getting the fork of Galaxy there are some instructions to follow.**
+
+- Warning: Mariott Execs, or staff are not helping YOU to setup API keys or setting up the bot for your ownself. These are only instructions to follow that's all.
+
+Your going to need these following requests:
+- OMBD API
+- api.urbandictionary.com
+
+Your setting these up for your ownselves none of us our going to help you.
+
+
+_Galaxy is not build for forking._
+**And, if you are forking. PLEASE CREDIT Mariott Marquis Bots!**
+
+(C) Copyright Mariott Marquis Bots 2017-18
