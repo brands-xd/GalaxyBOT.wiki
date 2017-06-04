@@ -107,3 +107,7 @@ what does this do... /sarcasm
 
 **warn**
 Warns the mentioned user
+
+
+**meme**
+Displays some cool memes
