@@ -5,6 +5,7 @@
 Your going to need these following requests:
 - OMBD API
 - api.urbandictionary.com
+- RandomCat
 
 Your setting these up for your ownselves none of us our going to help you.
 
