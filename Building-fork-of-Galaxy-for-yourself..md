@@ -9,7 +9,9 @@ Your going to need these following requests:
 Your setting these up for your ownselves none of us our going to help you.
 
 
-_Galaxy is not build for forking._
-**And, if you are forking. PLEASE CREDIT Mariott Marquis Bots!**
+_Galaxy is not built for forking._
+
+
+**IMPORTANT NOTE: IF YOU ARE FORKING GALAXY FOR YOUROWNSELF PLEASE CREDIT HasanBrandsXD or Mariott Marquis Bots, THIS IS A REQUEST FOR ALL USERS WHO ARE FORKING GALAXY!**
 
 (C) Copyright Mariott Marquis Bots 2017-18
