@@ -111,3 +111,7 @@ Warns the mentioned user
 
 **meme**
 Displays some cool memes
+
+
+**cat**
+Displays some cool cat-memes
