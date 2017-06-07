@@ -114,4 +114,8 @@ Displays some cool memes
 
 
 **cat**
-Displays some cool cat-memes
+Displays some cool cat-memes | API Down!
+
+
+**insult**
+Warning: This could really hurt people's feelings. Please proceed with caution.
