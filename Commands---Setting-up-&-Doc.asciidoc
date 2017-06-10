@@ -65,7 +65,7 @@ Purges the number of messages you ask. ++&purge (number)++
 
 
 **revive**
-Our team is currently working on this (. . .)
+Command was removed from our database since it was making too much troubles.
 
 
 **roleinfo**
@@ -73,7 +73,7 @@ Views the roleinfo needed for Galaxy.
 
 
 **russian**
-Our team is currently working on this (. . .)
+Play Russian Roultte! Works perfectly!
 
 
 **say**
