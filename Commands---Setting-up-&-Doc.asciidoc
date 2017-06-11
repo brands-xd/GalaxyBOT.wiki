@@ -30,11 +30,6 @@ Bans the user from the guild (^) Usage: ++&ban (@mention) (reason)++
 - Mod logs are sent to Mariott Logs for security.
 
 
-**imdb**
-(API is currently down)
-Read FAQs for information.
-
-
 **invite**
 Shows the invite link for Galaxy - Updates if client id is changed.
 
@@ -123,3 +118,7 @@ Displays some cool cat-memes | API Down!
 
 **insult**
 Warning: This could really hurt people's feelings. Please proceed with caution.
+
+
+**movie**
+IMDb is back! Works perfectly fine, we've updated the API for better performance! (&movie <film>)
