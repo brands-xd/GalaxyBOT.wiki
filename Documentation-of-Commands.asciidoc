@@ -32,7 +32,7 @@ GalaxyADMIN : This is required for the guild owner commands such as (purge) the 
 
 
 
-**Once you've done that you've setted up Galaxy! Now she is ready to go for your best performance!**
+**Once you've done that you've setted up Galaxy! Now she is ready for her best performance!**
 
 
 **Don't hesitate to report bugs by viewing the server by &support-server in #bug-reports**
