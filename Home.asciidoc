@@ -4,7 +4,7 @@
 _Here you will find how to setup galaxy, fork terms & conditions, and more._
 
 
-Keep in mind, that Galaxy is  built for forking. You can fork it, but there are some terms you need to accept before YOU release GalaxyFORK.
+Keep in mind, that Galaxy is NOT built for forking. You can fork it, but there are some terms you need to accept before YOU release GalaxyFORK.
 
 
 ~> Anyways, see you on the start-up guide! <~
