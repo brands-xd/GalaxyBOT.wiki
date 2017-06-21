@@ -192,3 +192,10 @@ IMDb is back! Works perfectly fine, we've updated the API for better performance
 
 
 Example: &movie star wars
+
+
+**slap**
+Slaps the mentioned user showing a slapping gif.
+
+
+Example: &slap @HasanBrandsXD#4120 (**special thanks to Smartbunny009 for the code**)
