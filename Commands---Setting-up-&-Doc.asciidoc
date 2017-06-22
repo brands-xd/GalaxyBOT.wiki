@@ -4,11 +4,8 @@ __We need to see that Galaxy's ping is below 1,000 ms for your Shard.__
 You can check it by the ++&ping++ command. If its more than 1,000 ms that means Galaxy is disconnected from the shard and has a late response. If the ping is more than 1,000 ms please ping the Mariott Execs. (https://discord.gg/7bDRSbY)
 
 
-**The Help Command**
-Just a normal asciidoc format text which shows the help commands upon your permission level.
-
-
-Example: &help, &h, or &halp
+**cmds**
+Shows the commands in the a modern design
 
 
 **start**
@@ -199,3 +196,25 @@ Slaps the mentioned user showing a slapping gif.
 
 
 Example: &slap @HasanBrandsXD#4120 (**special thanks to Smartbunny009 for the code**)
+
+
+**poke**
+Pokes the mentioned user showing a poke gif.
+
+
+Example: &poke @HasanBrandsXD#4120
+
+
+**changelogs**
+Views the changelogs
+
+
+**shame**
+Rings the shamebell on the mentioned user.
+
+
+Example: &shame @HasanBrandsXD#4120
+
+
+**coinflip**
+Flips the coin!
