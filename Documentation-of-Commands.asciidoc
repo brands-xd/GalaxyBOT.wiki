@@ -8,7 +8,7 @@ Despite you all know what is moderation but for Galaxy, its different. As mentio
 
 
 **Here's all you need to know:**
-Get *2** roles for now named ( Dead , Muted )
+Get *2* roles for now named ( Muted )
 
 **Parameters:**
 
