@@ -218,3 +218,27 @@ Example: &shame @HasanBrandsXD#4120
 
 **coinflip**
 Flips the coin!
+
+
+**play**
+Plays the music in the queue.
+
+
+**add**
+Adds a music to the queue ( YT URLS ONLY! ) 
+
+
+**skip**
+Skips the music from the queue
+
+
+**pause**
+Pauses the music
+
+
+**resume**
+Resumes the music
+
+
+**time**
+Shows the timelaps for the current song Galaxy is playing.
