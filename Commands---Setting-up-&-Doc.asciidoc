@@ -21,7 +21,6 @@ It's an interactive 8ball which tells your future if you ask it a question. Well
 
 Example: &8ball Am I cooler?
 
-
 **about**
 Shows additional information for Galaxy (guilds, shards & more)
 
