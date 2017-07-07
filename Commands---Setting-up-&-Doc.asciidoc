@@ -1,243 +1,202 @@
-All though, Galaxy needs to be setted up for her best performance upon your guild.
-**First off first - Checking the ping**
-__We need to see that Galaxy's ping is below 1,000 ms for your Shard.__
-You can check it by the ++&ping++ command. If its more than 1,000 ms that means Galaxy is disconnected from the shard and has a late response. If the ping is more than 1,000 ms please ping the Mariott Execs. (https://discord.gg/7bDRSbY)
+*Let's get started with the commands and the ping, to begin with Galaxy in a understandable and short version type &start in the a guild which has Galaxy.*
 
 
-**cmds**
-Shows the commands in the a modern design
+*_Galaxy's fun commands_*
 
+*piratespeak*
+This command will change your text into a piratey format. _(For example: &piratespeak Hey I am Galaxy)_
 
-**start**
-Start-up role guide.
+*reverse*
+This command will change your text into a reversed format. _(For example: &reverse Hey I am Galaxy)_
 
+*dog*
+This command will display a gif / picture of a dog, pretty cute huh?
 
-Example: &start
+*choose**
+This command will let Galaxy choose an option _(For example: &choose A pizza with a pineapple/Pineapple ice cream/cookies)_
 
+*joke*
+Galaxy will tell you a joke from the JokeNPM 
 
-**8ball**
-It's an interactive 8ball which tells your future if you ask it a question. Well, it wont really tell your future, but eh. It's just for entertainment purposes.
+*8ball*
+Galaxy will tell your future (not really, always ask for a second opinion) _(For example: &8ball Am I cooler?)_
 
+*cat*
+This command will display a gif / picture of a cat, pretty cute huh?
 
-Example: &8ball Am I cooler?
+*meme*
+Galaxy will display pictures of fucking memes.
 
-**about**
-Shows additional information for Galaxy (guilds, shards & more)
+*movie*
+Galaxy will gather information and tell you about a movie.  _(For example: &movie Star Wars)_
 
+*tv*
+Galaxy will gather information about a TV show and tell you. _(For example: Doctor Who)_
 
-Example: &about
+*slots*
+Chill & play slots!
 
+*insult*
+_This contains REALLY bad insults, continue with caution_
 
-**ban**
-(You need to have a 'Mods' role and the permissions with kick/ban)
-Bans the user from the guild (^) 
-- Mod logs are sent to Mariott Logs for security.
+*shame*
+Rings the shame bell on someone! _(For example: &shame @HasanBrandsXD#4120)_
 
+*coinflip*
+Galaxy will let you flip a coin and tell you weather you got heads or tails
 
-Example: &ban @HasanBrandsXD#4120 lmao
 
+*_Galaxy's Action commands_*
 
-**invite**
-Shows the invite link for Galaxy - Updates if client id is changed.
+*slap*
+Slaps a user! _(For example: &slap @HasanBrandsXD#4120)_
 
+*poke*
+Pokes a user! _(For example: &poke @HasanBrandsXD#4120)_
 
-Example: &invite
+*highfive*
+Highfives a user! _(For example: &highfive @HasanBrandsXD#4120)_
 
+*hug*
+Hugs a user! _(For example: &hug @HasanBrandsXD#4120)_
 
-**kick**
-(You need to have a 'Mods' role and the permissions for mute/lockdown/kick/ban)
-Kicks the user from the guild (^)
+*tickle*
+Tickles a user! _(For example: &tickle @HasanBrandsXD#4120)_
 
+*pat*
+Pats <3 a user! _(For example: &pat @HasanBrandsXD#4120)_
 
-Example: &kick @Maya#9410 rekt c:
 
+*_Galaxy's info commands_*
 
-**lockdown**
-(You need to have a 'Mods' role and the permissions for mute/lockdown/kick/ban)
-Locks the channel - should be in mili seconds!
+*support-server*
+Galaxy will display the support server
 
+*vote*
+Spend some time to vote galaxy <3
 
-Example: &lockdown 999
+*about*
+Shows additional information of Galaxy
 
+*botstats*
+View the botstats
 
-**mute**
-- Type mute again for unmute -
-(You need to have a 'Mods' role and the permissions for mute/lockdown/kick/ban)
-(Guild must require a 'muted' role)
-Mutes the mentioned user.
+*status*
+Views the short-form of the status page from Exana.IO API
 
+*changelogs*
+Shows Galaxy's changelogs so you are informed of updates!
 
-Example: &mute @HasanBrandsXD#4120 too annoying
+*cmds*
+Shows Galaxy's commands (specifically this)
 
+*invite*
+Views Galaxy's invite link <3
 
-**ping**
-Views the ping for your shard.
+*start*
+Shows how to start-up Galaxy.
 
+*ping*
+Ping for your server
 
-Example: &ping shard1 or &ping <for your shard>
 
+*_Galaxy's Utility commands_*
 
-**purge**
-Purges the number of messages you ask. ++&purge (number)++
+*shorten*
+Shortens a URL _(For example: &shorten https://superfuntime.org)_
 
+*forecast*
+Shows the forecast _(For example: &forecast Dubai)_
 
-Example: &purge 9
+*weather*
+Shows the current weather _(For example: &weather Dubai)_
 
+*wiki*
+Search the wiki! _(For example: &wiki galaxy)_
 
-**roleinfo**
-Views the roleinfo needed for Galaxy.
+*google*
+Searches Google _(For example: &google Galaxy)_
 
+*hello*
+Galaxy will say hello in 15 different languages
 
-Example: &roleinfo
+*discrim*
+Searches discrim of someone _(For example: &discrim 4120)_
 
+*urban*
+Searches the urban dictionary _(For example: &urban Galaxy)_
 
-**russian**
-Play Russian Roultte! (FIXED: beta)
+*say*
+Galaxy repeats you _(For example: hi)_
 
+*sinfo*
+Views server info
 
-Example: &russian pull
 
+*_Galaxy's moderation commands_*
 
-**say**
-Repeats what you say
+*kick*
+Kicks the user _(For example: &kick @HasanBrandsXD#4120 being stupid)_
 
+*ban*
+Bans the user _(For example: &ban @HasanBrandsXD#4120 breaking rules)_
 
-Example: &say Hey
+*mute*
+Mutes the user _(For example: &mute @HasanBrandsXD#4120 annoying)_
 
+*warn*
+Warns the user _(For example: &warn @HasanBrandsXD#4120 spamming)_
 
-**sinfo**
-Views the guild info (owner, members, roles)
+*lockdown*
+Lockdowns a channel _(For example: &lockdown 500000000)_
 
+*unban*
+Unbans the user _(For example: &unban <USER_ID>)_
 
-Example: &sinfo
 
+*_Galaxy's Guild Owner command_*
 
-**slot**
-Plays slot in Discord!
+*purge*
+Purges the X amount of messages _(For example: &purge 3)_
 
 
-Example: &slot
+*_Galaxy's voice commands_*
 
+*play*
+Plays the music queued.
 
-**stats**
-Views the stats for you. Or the mentioned user
+*add*
+Adds the music to the queue (YT URL ONLY) _(For example: &add https://www.youtube.com/watch?v=mfxQy5A_tHs&t=9s)_
 
-
-Example: &stats @HasanBrandsXD#4120 (OR) &stats <for yourself>
-
-
-**status**
-Views the status for Galaxy ( powered by exana.io )
-
-
-Example: &status
-
-
-**support-server**
-Views the link in your DMs for JW Mariott Marquis Bots.
-
-
-Example: &support-server
-
-
-**unban**
-(You need to have a 'Mods' role and the permissions with mute/lockdown/kick/ban)
-Unbans the mentioned user.
-
-
-Example: &unban @Maya#9410
-
-
-**urban**
-Views the Urban Dictionary
-
-
-Example: &urban galaxy
-
-
-**warn**
-Warns the mentioned user
-
-
-Example: &warn @HasanBrandsXD#4120 being too cool
-
-
-**meme**
-Displays some cool memes
-
-
-Example: &meme
-
-
-**cat**
-Displays some cool cat-memes | API Down!
-
-
-Example: &cat
-
-
-**insult**
-Warning: This could really hurt people's feelings. Please proceed with caution.
-
-
-Example: &insult @HasanBrandsXD#4120
-
-
-**movie**
-IMDb is back! Works perfectly fine, we've updated the API for better performance!
-
-
-Example: &movie star wars
-
-
-**slap**
-Slaps the mentioned user showing a slapping gif.
-
-
-Example: &slap @HasanBrandsXD#4120 (**special thanks to Smartbunny009 for the code**)
-
-
-**poke**
-Pokes the mentioned user showing a poke gif.
-
-
-Example: &poke @HasanBrandsXD#4120
-
-
-**changelogs**
-Views the changelogs
-
-
-**shame**
-Rings the shamebell on the mentioned user.
-
-
-Example: &shame @HasanBrandsXD#4120
-
-
-**coinflip**
-Flips the coin!
-
-
-**play**
-Plays the music in the queue.
-
-
-**add**
-Adds a music to the queue ( YT URLS ONLY! ) 
-
-
-**skip**
-Skips the music from the queue
-
-
-**pause**
+*pause*
 Pauses the music
 
-
-**resume**
+*resume*
 Resumes the music
 
+*skip*
+Skips one song / music from the queue
 
-**time**
-Shows the timelaps for the current song Galaxy is playing.
+*join*
+Joins your voice channel
+
+*time*
+Shows the time of the current music playing done
+
+
+*_Galaxy's Game stats commands_*
+
+*minecraft*
+Shows the info of IP & port requested _(For example: &minecraft mc.superfuntime.org:19132)_
+
+*battlefield4 (slow atm)*
+Shows the Battlefield 4 player stats _(For example: &battlefield4 Wipe)_
+
+
+
+*_XXX END OF COMMAND LIST XXX_*
+
+*_WE HOPE YOU ENJOY YOUR DAY WITH GALAXY <3_*
+
+
+_(C) Copyright Galaxy Mariott 2016-17. All right reserved._
