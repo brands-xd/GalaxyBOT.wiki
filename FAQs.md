@@ -1,13 +1,10 @@
-> Galaxy dosent reply when I use a command
-_Ans: Please report Mariott Marquis Bots or DM HasanBrandsXD probably Galaxy was disconnected from your/other shard._
+**Why is my ping so high, what to do?** ->
+Ans: Hope your server list is not too full, either join the support server by __&support-server__ or DM Hasan by this tag: HasanBrandsXD#4120, our workers might have to join your server if the problem is still not fixed.
 
 
-> Galaxy dosent "edit" messages if I use &ping
-_Ans: The ping can be high, or probably reconnecting to a particular shard which causes interfearance to ping and editing messages.
+**Why is the &cmds not working?** ->
+Ans: Sometimes Galaxy cannot send big embeds due to some "confidential" error.
 
-
-> (Most FAQs) IMDb command dosent work!
-_Ans: Well, to this Most FAQs, our IMDb API is not stable or Galaxy needs to be connected to anothet API key. Please dont alert HasanBrandsXD#4120 for any query about IMDb. 
 
 
 
