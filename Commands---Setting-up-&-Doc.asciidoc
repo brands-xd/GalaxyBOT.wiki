@@ -3,6 +3,9 @@
 
 *_Galaxy's fun commands_*
 
+*catfact*
+Galaxy will tell you a cool catfact
+
 *piratespeak*
 This command will change your text into a piratey format. _(For example: &piratespeak Hey I am Galaxy)_
 
