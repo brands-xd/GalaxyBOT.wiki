@@ -135,6 +135,12 @@ Views server info
 
 *_Galaxy's moderation commands_*
 
+*textmute*
+Mutes a user from speaking from the whole server _(For example: &mute @HasanBrandsXD#4120 shitposting)_
+
+*textunmute*
+Unmutes a user from speaking from the whole server _(For example: &mute @HasanBrandsXD#4120 admitted mistake)_
+
 *kick*
 Kicks the user _(For example: &kick @HasanBrandsXD#4120 being stupid)_
 
@@ -143,6 +149,9 @@ Bans the user _(For example: &ban @HasanBrandsXD#4120 breaking rules)_
 
 *mute*
 Mutes the user _(For example: &mute @HasanBrandsXD#4120 annoying)_
+
+*unmute*
+Unmutes the user _(For example &unmute @HasanBrandsXD#4120 innocent)_
 
 *warn*
 Warns the user _(For example: &warn @HasanBrandsXD#4120 spamming)_
