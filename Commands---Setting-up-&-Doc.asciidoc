@@ -105,6 +105,12 @@ Ping for your server
 
 *_Galaxy's Utility commands_*
 
+*avatar*
+Galaxy will show the avatar of the requested username. _(For example: &avatar HasanBrandsXD#4120)_
+
+*userinfo*
+Galaxy will show the userinfo of the requested username. _(For example: &userinfo @HasanBrandsXD#4120)_
+
 *shorten*
 Shortens a URL _(For example: &shorten https://superfuntime.org)_
 
