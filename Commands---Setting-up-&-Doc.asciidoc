@@ -7,22 +7,22 @@
 Galaxy will tell you a cool catfact
 
 *piratespeak*
-This command will change your text into a piratey format. _(For example: &piratespeak Hey I am Galaxy)_
+This command will change your text into a piratey format. _(For example: `&piratespeak Hey I am Galaxy`)_
 
 *reverse*
-This command will change your text into a reversed format. _(For example: &reverse Hey I am Galaxy)_
+This command will change your text into a reversed format. _(For example: `&reverse Hey I am Galaxy`)_
 
 *dog*
 This command will display a gif / picture of a dog, pretty cute huh?
 
 *choose**
-This command will let Galaxy choose an option _(For example: &choose A pizza with a pineapple/Pineapple ice cream/cookies)_
+This command will let Galaxy choose an option _(For example: `&choose A pizza with a pineapple/Pineapple ice cream/cookies`)_
 
 *joke*
 Galaxy will tell you a joke from the JokeNPM 
 
 *8ball*
-Galaxy will tell your future (not really, always ask for a second opinion) _(For example: &8ball Am I cooler?)_
+Galaxy will tell your future (not really, always ask for a second opinion) _(For example: `&8ball Am I cooler?`)_
 
 *cat*
 This command will display a gif / picture of a cat, pretty cute huh?
@@ -31,10 +31,10 @@ This command will display a gif / picture of a cat, pretty cute huh?
 Galaxy will display pictures of fucking memes.
 
 *movie*
-Galaxy will gather information and tell you about a movie.  _(For example: &movie Star Wars)_
+Galaxy will gather information and tell you about a movie.  _(For example: `&movie Star Wars`)_
 
 *tv*
-Galaxy will gather information about a TV show and tell you. _(For example: Doctor Who)_
+Galaxy will gather information about a TV show and tell you. _(For example: `&tv Doctor Who`)_
 
 *slots*
 Chill & play slots!
@@ -43,7 +43,7 @@ Chill & play slots!
 _This contains REALLY bad insults, continue with caution_
 
 *shame*
-Rings the shame bell on someone! _(For example: &shame @HasanBrandsXD#4120)_
+Rings the shame bell on someone! _(For example: `&shame @HasanBrandsXD#4120`)_
 
 *coinflip*
 Galaxy will let you flip a coin and tell you weather you got heads or tails
@@ -52,22 +52,22 @@ Galaxy will let you flip a coin and tell you weather you got heads or tails
 *_Galaxy's Action commands_*
 
 *slap*
-Slaps a user! _(For example: &slap @HasanBrandsXD#4120)_
+Slaps a user! _(For example: `&slap @HasanBrandsXD#4120`)_
 
 *poke*
-Pokes a user! _(For example: &poke @HasanBrandsXD#4120)_
+Pokes a user! _(For example: `&poke @HasanBrandsXD#4120`)_
 
 *highfive*
-Highfives a user! _(For example: &highfive @HasanBrandsXD#4120)_
+Highfives a user! _(For example: `&highfive @HasanBrandsXD#4120`)_
 
 *hug*
-Hugs a user! _(For example: &hug @HasanBrandsXD#4120)_
+Hugs a user! _(For example: `&hug @HasanBrandsXD#4120`)_
 
 *tickle*
-Tickles a user! _(For example: &tickle @HasanBrandsXD#4120)_
+Tickles a user! _(For example: `&tickle @HasanBrandsXD#4120`)_
 
 *pat*
-Pats <3 a user! _(For example: &pat @HasanBrandsXD#4120)_
+Pats <3 a user! _(For example: `&pat @HasanBrandsXD#4120`)_
 
 
 *_Galaxy's info commands_*
@@ -106,37 +106,37 @@ Ping for your server
 *_Galaxy's Utility commands_*
 
 *avatar*
-Galaxy will show the avatar of the requested username. _(For example: &avatar HasanBrandsXD#4120)_
+Galaxy will show the avatar of the requested username. _(For example: `&avatar HasanBrandsXD#4120`)_
 
 *userinfo*
-Galaxy will show the userinfo of the requested username. _(For example: &userinfo @HasanBrandsXD#4120)_
+Galaxy will show the userinfo of the requested username. _(For example: `&userinfo @HasanBrandsXD#4120`)_
 
 *shorten*
-Shortens a URL _(For example: &shorten https://superfuntime.org)_
+Shortens a URL _(For example: `&shorten https://superfuntime.org`)_
 
 *forecast*
-Shows the forecast _(For example: &forecast Dubai)_
+Shows the forecast _(For example: `&forecast Dubai`)_
 
 *weather*
-Shows the current weather _(For example: &weather Dubai)_
+Shows the current weather _(For example: `&weather Dubai`)_
 
 *wiki*
-Search the wiki! _(For example: &wiki galaxy)_
+Search the wiki! _(For example: `&wiki galaxy`)_
 
 *google*
-Searches Google _(For example: &google Galaxy)_
+Searches Google _(For example: `&google Galaxy`)_
 
 *hello*
 Galaxy will say hello in 15 different languages
 
 *discrim*
-Searches discrim of someone _(For example: &discrim 4120)_
+Searches discrim of someone _(For example: `&discrim 4120`)_
 
 *urban*
-Searches the urban dictionary _(For example: &urban Galaxy)_
+Searches the urban dictionary _(For example: `&urban Galaxy`)_
 
 *say*
-Galaxy repeats you _(For example: hi)_
+Galaxy repeats you _(For example: `&say hi`)_
 
 *sinfo*
 Views server info
@@ -145,37 +145,37 @@ Views server info
 *_Galaxy's moderation commands_*
 
 *textmute*
-Mutes a user from speaking from the whole server _(For example: &mute @HasanBrandsXD#4120 shitposting)_
+Mutes a user from speaking from the whole server _(For example: `&textmute @HasanBrandsXD#4120 shitposting`)_
 
 *textunmute*
-Unmutes a user from speaking from the whole server _(For example: &mute @HasanBrandsXD#4120 admitted mistake)_
+Unmutes a user from speaking from the whole server _(For example: `&textunmute @HasanBrandsXD#4120 admitted mistake`)_
 
 *kick*
-Kicks the user _(For example: &kick @HasanBrandsXD#4120 being stupid)_
+Kicks the user _(For example: `&kick @HasanBrandsXD#4120 being stupid`)_
 
 *ban*
-Bans the user _(For example: &ban @HasanBrandsXD#4120 breaking rules)_
+Bans the user _(For example: `&ban @HasanBrandsXD#4120 breaking rules`)_
 
 *mute*
-Mutes the user _(For example: &mute @HasanBrandsXD#4120 annoying)_
+Mutes the user _(For example: `&mute @HasanBrandsXD#4120 annoying`)_
 
 *unmute*
-Unmutes the user _(For example &unmute @HasanBrandsXD#4120 innocent)_
+Unmutes the user _(For example `&unmute @HasanBrandsXD#4120 innocent`)_
 
 *warn*
-Warns the user _(For example: &warn @HasanBrandsXD#4120 spamming)_
+Warns the user _(For example: &warn `@HasanBrandsXD#4120 spamming`)_
 
 *lockdown*
-Lockdowns a channel _(For example: &lockdown 500000000)_
+Lockdowns a channel (ms) _(For example: `&lockdown 500000000`)_
 
 *unban*
-Unbans the user _(For example: &unban <USER_ID>)_
+Unbans the user _(For example: `&unban <USER_ID>`)_
 
 
 *_Galaxy's Guild Owner command_*
 
 *purge*
-Purges the X amount of messages _(For example: &purge 3)_
+Purges the X amount of messages _(For example: `&purge 3`)_
 
 
 *_Galaxy's voice commands_*
@@ -184,7 +184,7 @@ Purges the X amount of messages _(For example: &purge 3)_
 Plays the music queued.
 
 *add*
-Adds the music to the queue (YT URL ONLY) _(For example: &add https://www.youtube.com/watch?v=mfxQy5A_tHs&t=9s)_
+Adds the music to the queue (YT URL ONLY) _(For example: `&add https://www.youtube.com/watch?v=mfxQy5A_tHs&t=9s`)_
 
 *pause*
 Pauses the music
@@ -205,10 +205,10 @@ Shows the time of the current music playing done
 *_Galaxy's Game stats commands_*
 
 *minecraft*
-Shows the info of IP & port requested _(For example: &minecraft mc.superfuntime.org:19132)_
+Shows the info of IP & port requested _(For example: `&minecraft mc.superfuntime.org:19132`)_
 
 *battlefield4 (slow atm)*
-Shows the Battlefield 4 player stats _(For example: &battlefield4 Wipe)_
+Shows the Battlefield 4 player stats _(For example: `&battlefield4 Wipe`)_
 
 
 
