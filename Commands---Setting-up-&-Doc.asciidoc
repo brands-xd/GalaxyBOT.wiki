@@ -3,6 +3,9 @@
 
 *_Galaxy's fun commands_*
 
+*leet*
+Changes text to leeted format _(For example: `&leet Hey everyone!`)_
+
 *catfact*
 Galaxy will tell you a cool catfact
 
