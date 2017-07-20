@@ -111,6 +111,12 @@ Ping for your server
 
 *_Galaxy's Utility commands_*
 
+*poll*
+Starts a poll _(For example: `&poll What should I do?;Play a game;Dance & sing
+
+*endpoll*
+Ends the currentpoll you have started.
+
 *avatar*
 Galaxy will show the avatar of the requested username. _(For example: `&avatar HasanBrandsXD#4120`)_
 
