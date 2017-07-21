@@ -1,6 +1,6 @@
 *Let's get started with the commands and the ping, to begin with Galaxy in a understandable and short version type &start in the a guild which has Galaxy.*
 
-
+image::https://cdn.discordapp.com/attachments/320128951311794188/337909154712780810/unknown.png[Permissions]
 *_Galaxy's fun commands_*
 
 *fortune*
