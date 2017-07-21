@@ -78,17 +78,14 @@ Pats <3 a user! _(For example: `&pat @HasanBrandsXD#4120`)_
 
 *_Galaxy's info commands_*
 
-*support-server*
-Galaxy will display the support server
-
 *vote*
 Spend some time to vote galaxy <3
 
 *about*
 Shows additional information of Galaxy
 
-*botstats*
-View the botstats
+*stats
+View the stats for your shard.
 
 *status*
 Views the short-form of the status page from Exana.IO API
