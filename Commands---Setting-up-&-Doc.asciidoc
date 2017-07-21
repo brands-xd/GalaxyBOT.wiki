@@ -186,6 +186,9 @@ Unbans the user _(For example: `&unban <USER_ID>`)_
 *purge*
 Purges the X amount of messages _(For example: `&purge 3`)_
 
+*modlog*
+Enables mod log in the channel.
+
 
 *_Galaxy's voice commands_*
 
