@@ -192,6 +192,8 @@ Enables mod log in the channel.
 
 *_Galaxy's voice commands_*
 
+*youtubesearch*
+Searches youtube _(For example: `&youtubesearch This is my world`)_
 *play*
 Plays the music queued.
 
