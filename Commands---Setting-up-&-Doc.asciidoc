@@ -3,6 +3,8 @@
 
 *_Galaxy's fun commands_*
 
+*anime*
+Searches Anime from Kitsu _(For example: `&anime cute`)_
 *fortune*
 Galaxy will tell your fortune!
 
@@ -182,6 +184,18 @@ Unbans the user _(For example: `&unban <USER_ID>`)_
 
 
 *_Galaxy's Guild Owner command_*
+
+*greet*
+Sets greet channel in a specific channel.
+
+*greetmessage*
+Sets greet message _(For example: `&greetmessae Welcome $user to this $server`)_
+
+*farewell*
+Sets farewell channel
+
+*farewellmessage*
+Sets greet message _(For example: `&greetmessage Goodbye $user`)_
 
 *purge*
 Purges the X amount of messages _(For example: `&purge 3`)_
