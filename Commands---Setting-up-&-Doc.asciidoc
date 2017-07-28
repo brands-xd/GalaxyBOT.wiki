@@ -5,6 +5,7 @@
 
 *anime*
 Searches Anime from Kitsu _(For example: `&anime cute`)_
+
 *fortune*
 Galaxy will tell your fortune!
 
