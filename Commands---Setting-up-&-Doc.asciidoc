@@ -110,6 +110,9 @@ Ping for your server
 
 *_Galaxy's Utility commands_*
 
+*reminder*
+Sets a reminder! _(For example: `&reminder -d 10m30s Get back to work.`)_
+
 *poll*
 Starts a poll _(For example: `&poll What should I do?;Play a game;Dance & sing
 
