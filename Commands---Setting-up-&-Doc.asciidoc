@@ -3,6 +3,9 @@
 
 *_Galaxy's fun commands_*
 
+*fliptext*
+Flips the text! _(For example: `&fliptext Upside down`)_
+
 *anime*
 Searches Anime from Kitsu _(For example: `&anime cute`)_
 
