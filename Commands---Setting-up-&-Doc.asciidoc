@@ -3,6 +3,9 @@
 
 *_Galaxy's fun commands_*
 
+*yomomma*
+Tells a yomomma joke. (Just please don't take it seriously)
+
 *fliptext*
 Flips the text! _(For example: `&fliptext Upside down`)_
 
