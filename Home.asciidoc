@@ -1,11 +1,5 @@
-*Welcome to GalaxyBOT wiki*
+GalaxyBOT Wiki
 
+_Welcome! I'm glad you're here. Let's get started. On this wiki, you can find the commands list and help._
 
-_Here you will find how to setup galaxy, fork terms & conditions, and more._
-
-
-Keep in mind, that Galaxy is NOT built for forking. You can fork it, but there are some terms you need to accept before YOU release GalaxyFORK.
-
-
-~> Anyways, see you on the start-up guide! <~
-
+Please click 'Pages' on the right side of your screen to see a few pages that are on this wiki.
